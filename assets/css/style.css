@@ -1,0 +1,62 @@
+
+/* Simple, clean stylesheet for Nyame Nanim Enterprise */
+:root{
+  --blue:#0b5bb1;
+  --deep:#003366;
+  --muted:#6b7280;
+  --accent:#0b74d1;
+  --max-width:1100px;
+}
+*{box-sizing:border-box}
+body{font-family:Inter, Poppins, Arial, sans-serif;margin:0;color:#111;background:#fff;line-height:1.6}
+.container{max-width:var(--max-width);margin:0 auto;padding:0 20px}
+.site-header{background:#fff;border-bottom:1px solid #eee;position:sticky;top:0;z-index:50}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+.brand{display:flex;align-items:center;gap:12px}
+.logo-placeholder{width:54px;height:54px;background:linear-gradient(135deg,var(--blue),var(--deep));color:#fff;display:flex;align-items:center;justify-content:center;border-radius:8px;font-weight:700;font-size:18px}
+.brand-text h1{margin:0;font-size:18px;color:var(--deep)}
+.brand-text p{margin:0;font-size:13px;color:var(--muted)}
+.main-nav a{margin-left:18px;color:var(--deep);text-decoration:none;font-weight:600}
+.main-nav a:hover{text-decoration:underline}
+.hero{padding:44px 0;background:linear-gradient(180deg,rgba(11,91,177,0.06),rgba(11,91,177,0.02))}
+.hero-inner{display:flex;gap:30px;align-items:center;flex-wrap:wrap}
+.hero-copy{flex:1;min-width:260px}
+.hero-copy h2{font-size:28px;color:var(--deep);margin:0 0 8px}
+.hero-copy p{margin:0 0 16px;color:var(--muted)}
+.hero-ctas .btn{display:inline-block;margin-right:12px}
+.hero-image{flex-basis:320px;display:flex;align-items:center;justify-content:center}
+.phone-card{width:220px;height:400px;border-radius:22px;border:8px solid #f3f6fb;background:#fff;box-shadow:0 8px 30px rgba(2,6,23,0.06);display:flex;align-items:center;justify-content:center}
+.phone-screen{width:84%;background:linear-gradient(180deg,#f7fbff,#ffffff);padding:18px;border-radius:12px;text-align:left}
+.phone-screen h3{margin:0 0 6px;color:var(--deep)}
+.phone-screen ul{padding-left:18px;margin:6px 0 0;color:var(--muted)}
+.services-preview{padding:30px 0}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:16px}
+.card{border:1px solid #eef3fb;padding:18px;border-radius:10px;background:#fff;min-height:120px}
+.trust{padding:18px 0;border-top:1px solid #f3f4f6}
+.badges{display:flex;gap:12px;margin-top:12px}
+.badge{background:#f8fbff;border:1px solid #e6f0ff;padding:10px 12px;border-radius:8px}
+.testimonials{padding:24px 0}
+.test-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+blockquote{background:#fbfdff;border-left:4px solid var(--blue);padding:12px;border-radius:8px;margin:0}
+.map-cta{padding:20px 0}
+.map-wrap iframe{width:100%;height:360px;border:0;border-radius:8px}
+.contact-info{margin-top:10px;color:var(--muted)}
+.site-footer{background:#f8fafc;border-top:1px solid #eef3fb;padding:20px 0;margin-top:30px}
+.footer-inner{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.footer-left h4{margin:0;color:var(--deep)}
+.footer-right nav a{margin-right:10px;color:var(--muted);text-decoration:none}
+.btn{Padding:10px 16px;border-radius:8px;border:0;cursor:pointer;text-decoration:none;display:inline-block}
+.btn.primary{background:var(--blue);color:#fff}
+.btn.outline{border:1px solid var(--blue);color:var(--blue);background:#fff}
+.content{padding:30px 0}
+.content h2{color:var(--deep)}
+.contact-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.contact-card{border:1px solid #eef3fb;padding:12px;border-radius:8px}
+label{display:block;margin-bottom:8px;font-size:14px;color:var(--muted)}
+input[type=text], textarea{width:100%;padding:10px;border:1px solid #e6eef9;border-radius:6px}
+.map-small iframe{width:100%;height:220px;border:0;border-radius:8px;margin-top:12px}
+@media(max-width:720px){
+  .test-grid{grid-template-columns:1fr}
+  .hero-inner{flex-direction:column-reverse}
+  .main-nav{display:none}
+}
